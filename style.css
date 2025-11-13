@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    margin:0;
+    padding:0;
+    background-color:none;
+    display:flex;
+}
+.sidebar{
+    min-height:600vh;
+    width:19%;
+    background-color:rgb(41, 1, 41);
+    display:inline-block;
+    position:fixed;
+}
+.content{
+    height:100%;
+    width: 80%;
+    background-color:rgb(245, 205, 233);
+    display:inline-block;
+    margin-left:256px;
+    flex: 1;
+}
+
+.profileimg{
+    height:150px;
+    width:150px;
+    border-radius:50%;
+    border:5px solid rgb(241, 145, 241);
+}
+.list{
+    list-style-type:none;
+}
+.list a{
+    color:rgb(241, 145, 241);
+    text-decoration: none;
+}
+.list a:hover{
+    color:white;
+}
+.me{
+    color:rgb(41, 1, 41)
+}
+.you{
+    color:rgb(45, 15, 73);
+}
+.you a{
+    color:rgb(45, 15, 73);
+}
+.you a:hover{
+    color:white;
+}
+.car{
+    color:rgb(98, 13, 177)
+}
+.bee{
+    color:rgb(153, 64, 236)
+}
+.icons{
+    width: 200px;
+    height: 200px;
+    display:inline;
+    margin-top: 30px;
+    justify-content: center;
+}
+.list{
+    color:rgb(98, 13, 177);
+}
+.list2{
+    color:rgb(98, 13, 177);
+}
+.list2 i{
+    color:rgb(240, 199, 16);
+}
